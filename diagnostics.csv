@@ -1,0 +1,9 @@
+WDI_Code,Indicator,Direction,Min_used,Max_used,Count
+BX.GSR.CCIS.ZS,ICT service exports (% of service exports (BoP)),↑,1.3994295737294473,49.362826841240484,538
+EG.EGY.PRIM.PP.KD,Energy intensity level of primary energy (MJ/$2017 PPP GDP),↓,1.4803,8.406700000000003,502
+EG.ELC.RNEW.ZS,Renewable electricity output (% of total electricity output),↑,2.030947646188369,97.80381418695916,468
+GB.XPD.RSDV.GD.ZS,Research & development expenditure (% of GDP),↑,0.12661800265312204,4.310001487731926,493
+IT.CEL.SETS.P2,Mobile cellular subscriptions (per 100 people),↑,72.18684,171.86627999999996,545
+IT.NET.BBND.P2,Fixed broadband subscriptions (per 100 people),↑,1.292656,46.80547999999999,546
+IT.NET.USER.ZS,Individuals using the Internet (% of population),↑,15.588,98.0,544
+NY.GDP.PCAP.CD,GDP per capita (current US$),↑,1639.578005599011,101746.57167859546,546

@@ -1,0 +1,11 @@
+Indicator, WDI_Code, Source
+Individuals using the Internet (% of population), IT.NET.USER.ZS,WDI (ITU)
+Fixed broadband subscriptions (per 100 people), IT.NET.BBND.P2,WDI (ITU)
+Mobile cellular subscriptions (per 100 people), IT.CEL.SETS.P2,WDI (ITU)
+Research & development expenditure (% of GDP), GB.XPD.RSDV.GD.ZS, WDI (UNESCO)
+Renewable electricity output (% of total electricity output), EG.ELC.RNEW.ZS, WDI (IEA)
+Energy intensity level of primary energy (MJ/$2017 PPP GDP), EG.EGY.PRIM.PP.KD,WDI (IEA/UN/World Bank)
+CO2 emissions (kg per 2021 PPP $ of GDP), EN.ATM.CO2E.PP.GD.KD, WDI (WRI/World Bank)
+GDP per capita (current US$), NY.GDP.PCAP.CD, WDI (World Bank)
+ICT service exports (% of service exports (BoP)), BX.GSR.CCIS.ZS, WDI (World Bank)
+Unemployment (total (% of total labor force)), SL.UEM.TOTL.ZS, WDI (ILO/World Bank)
